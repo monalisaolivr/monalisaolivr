@@ -16,7 +16,7 @@
 HTML • CSS • Python • Kali Linux
 
 ## 📂 Projetos em destaque
-LOADING...
+- [tela-login](https://github.com/monalisaolivr/tela-login): login com boas práticas de segurança no front-end
 
 ## 🏅 Plataformas
 [TryHackMe](https://tryhackme.com/p/mokadissima) • [Hack The Box](https://profile.hackthebox.com/profile/01a243b3-b67d-7000-baa9-22eac7037ad8?utm_medium=copy_url) • [Root Me](https://www.root-me.org/Monalisa-1161681?lang=fr#d944f5844abc5007970035f6e6048ce8)
