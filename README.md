@@ -13,7 +13,7 @@
 - Python para automação em segurança
 
 ## 🛠️ Ferramentas e tecnologias
-HTML • CSS • Python • Bash • Kali Linux • Wireshark • Nmap • Burp Suite
+HTML • CSS • Python • Kali Linux
 
 ## 📂 Projetos em destaque
 LOADING...
